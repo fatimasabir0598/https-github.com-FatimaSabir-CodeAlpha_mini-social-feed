@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mini social · feed</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="app" id="app">
+        <h1><i class="fas fa-hashtag"></i> mini social</h1>
+
+        <div class="profile-card" id="profileCard">
+            <div class="avatar" id="profileAvatar">JD</div>
+            <div class="profile-info">
+                <div class="name" id="profileName">
+                    Jane Doe
+                    <span style="font-size:0.8rem; font-weight:400; color:#3b82f6;">
+                        <i class="fas fa-check-circle"></i>
+                    </span>
+                </div>
+                <div class="handle" id="profileHandle">@janedoe · 2 min ago</div>
+                <div class="profile-stats">
+                    <span><i class="fas fa-pen"></i> <span id="postCount">3</span> posts</span>
+                    <span><i class="fas fa-user-plus"></i> <span id="followerCount">142</span> followers</span>
+                    <span><i class="fas fa-user-check"></i> <span id="followingCount">88</span> following</span>
+                </div>
+            </div>
+            <button class="follow-btn" id="followBtn">
+                <i class="fas fa-user-plus"></i> Follow
+            </button>
+        </div>
+
+        <div class="create-post">
+            <input type="text" id="postInput" placeholder="What's on your mind?" />
+            <button id="createPostBtn"><i class="fas fa-plus-circle"></i> Post</button>
+        </div>
+
+        <div class="feed" id="feedContainer"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
